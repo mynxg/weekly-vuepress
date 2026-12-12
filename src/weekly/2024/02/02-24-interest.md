@@ -137,7 +137,7 @@ SEO资源目录
 
 
 
-[https://www.yt-blog.top/9952/](https://www.yt-blog.top/9952/)
+[https://blog.fgx0.cn/9952/](https://blog.fgx0.cn/9952/)
 >vercel部署web，国内访问加速技巧
 
 
